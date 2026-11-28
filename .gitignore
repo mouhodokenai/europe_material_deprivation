@@ -1,0 +1,19 @@
+# Виртуальное окружение
+.venv
+
+# Служебные файлы Python
+__pycache__
+.pyc
+
+# Служебные файлы Jupyter
+.ipynb_checkpoints
+
+# Служебные файлы VS Code (необязательно)
+.vscode
+
+# Служебные файлы системы
+.DS_Store
+Thumbs.db
+
+# Дубликат данных
+.parquet
