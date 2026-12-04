@@ -1,0 +1,86 @@
+dimension,code,label
+age,TOTAL,Total
+age,Y11-15,From 11 to 15 years
+age,Y12-17,From 12 to 17 years
+age,Y15-19,From 15 to 19 years
+age,Y15-24,From 15 to 24 years
+age,Y15-29,From 15 to 29 years
+age,Y16-19,From 16 to 19 years
+age,Y16-24,From 16 to 24 years
+age,Y16-29,From 16 to 29 years
+age,Y16-64,From 16 to 64 years
+age,Y18-24,From 18 to 24 years
+age,Y18-59,From 18 to 59 years
+age,Y18-64,From 18 to 64 years
+age,Y18-74,From 18 to 74 years
+age,Y20-24,From 20 to 24 years
+age,Y20-29,From 20 to 29 years
+age,Y25-29,From 25 to 29 years
+age,Y25-34,From 25 to 34 years
+age,Y25-49,From 25 to 49 years
+age,Y25-54,From 25 to 54 years
+age,Y25-59,From 25 to 59 years
+age,Y35-44,From 35 to 44 years
+age,Y45-54,From 45 to 54 years
+age,Y50-64,From 50 to 64 years
+age,Y55-64,From 55 to 64 years
+age,Y6-10,From 6 to 10 years
+age,Y6-11,From 6 to 11 years
+age,Y65-74,From 65 to 74 years
+age,Y_GE16,16 years or over
+age,Y_GE18,18 years or over
+age,Y_GE55,55 years or over
+age,Y_GE60,60 years or over
+age,Y_GE65,65 years or over
+age,Y_GE75,75 years or over
+age,Y_GE85,85 years or over
+age,Y_LT16,Less than 16 years
+age,Y_LT18,Less than 18 years
+age,Y_LT6,Less than 6 years
+age,Y_LT60,Less than 60 years
+age,Y_LT65,Less than 65 years
+age,Y_LT75,Less than 75 years
+country,AL,Albania
+country,AT,Austria
+country,BE,Belgium
+country,BG,Bulgaria
+country,CH,Switzerland
+country,CY,Cyprus
+country,CZ,Czechia
+country,DE,Germany
+country,DK,Denmark
+country,EE,Estonia
+country,EL,Greece
+country,ES,Spain
+country,EU27_2020,European Union - 27 countries (from 2020)
+country,FI,Finland
+country,FR,France
+country,HR,Croatia
+country,HU,Hungary
+country,IE,Ireland
+country,IS,Iceland
+country,IT,Italy
+country,LT,Lithuania
+country,LU,Luxembourg
+country,LV,Latvia
+country,ME,Montenegro
+country,MK,North Macedonia
+country,MT,Malta
+country,NL,Netherlands
+country,NO,Norway
+country,PL,Poland
+country,PT,Portugal
+country,RO,Romania
+country,RS,Serbia
+country,SE,Sweden
+country,SI,Slovenia
+country,SK,Slovakia
+country,TR,Turkiye
+country,UK,United Kingdom
+flag,b,break in time series
+flag,e,estimated
+flag,p,provisional
+flag,u,low reliability
+sex,F,Females
+sex,M,Males
+sex,T,Total
