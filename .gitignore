@@ -3,12 +3,12 @@
 
 # Служебные файлы Python
 __pycache__
-.pyc
+*.pyc
 
 # Служебные файлы Jupyter
 .ipynb_checkpoints
 
-# Служебные файлы VS Code (необязательно)
+# Служебные файлы VS Code 
 .vscode
 
 # Служебные файлы системы
@@ -16,4 +16,4 @@ __pycache__
 Thumbs.db
 
 # Дубликат данных
-.parquet
+*.parquet
